@@ -1,0 +1,22 @@
+body {
+    margin: 20px;
+    font-family: 'Arial', sans-serif;
+   
+}
+
+.profile-image {
+    width: 150px;
+}
+
+.card {
+     text-align: center;
+    width: 400px;
+    padding: 20px;
+    display:flex;
+    justify-content: space-around;
+    margin:0px auto;
+    background: blanchedalmond;
+    color: #2b2839;
+    border-bottom: 6px solid ;
+    border-top: 6px solid ;
+}
